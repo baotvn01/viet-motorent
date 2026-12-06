@@ -12,7 +12,7 @@ using RentalMoto.Data;
 namespace RentalMoto.Migrations
 {
     [DbContext(typeof(ApplicationDbContext))]
-    [Migration("20260904180805_InitialCreate")]
+    [Migration("20261206084536_InitialCreate")]
     partial class InitialCreate
     {
         /// <inheritdoc />
